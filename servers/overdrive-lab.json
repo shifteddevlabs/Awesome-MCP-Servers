@@ -1,0 +1,9 @@
+{
+  "name": "Overdrive Lab",
+  "url": "https://github.com/shifteddevlabs/overdrive-lab-agents",
+  "category": "marketing",
+  "transport": "http",
+  "description": "Draft and review social content for a brand and schedule approved posts via Streamable HTTP with OAuth. The Agent plan costs $24.99 per brand per month after a 7-day trial that requires a card.",
+  "endpoint": "https://mcp.overdrivelab.com/mcp",
+  "registry": "com.overdrivelab/overdrive-lab"
+}
